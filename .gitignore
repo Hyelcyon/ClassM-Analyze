@@ -1,9 +1,9 @@
-# OS & Filesystem
+# OS
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Editors & IDEs
+# IDE
 .idea/
 .vscode/*
 !.vscode/settings.json
@@ -14,9 +14,9 @@ desktop.ini
 *.swo
 *~
 
-# Secrets & Certificates
-*.env
-*.env.*
+# Env / Secrets
+.env
+.env.*
 !.env.example
 *.pem
 *.key
@@ -34,7 +34,7 @@ venv/
 .mypy_cache/
 .ruff_cache/
 
-# Binaries & Drivers
+# Binaries
 *.exe
 *.dll
 *.sys
@@ -42,7 +42,7 @@ venv/
 *.lib
 *.obj
 
-# IDA Pro Databases & Temp Files
+# IDA
 *.i64
 *.idb
 *.id0
@@ -51,7 +51,7 @@ venv/
 *.nam
 *.til
 
-# Logs & Temporary Files
+# Logs / Temp
 *.log
 *.tmp
 *.bak
